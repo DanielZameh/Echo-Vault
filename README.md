@@ -15,9 +15,6 @@ Most systems today force users to over-share personal data. Echo Vault experimen
 ### Tech Stack
 - HTML / CSS / JavaScript
 
-### Note on Development
-This project was built with significant assistance from AI tools. The concept, direction, and testing were done by me. The majority of the implementation was AI-assisted.
-
 ### Status
 Prototype / Exploratory project
 
