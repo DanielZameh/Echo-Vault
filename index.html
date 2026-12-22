@@ -600,13 +600,11 @@
                 <div class="hidden md:flex items-center gap-8">
                     <a href="#how-it-works" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">How It Works</a>
                     <a href="#features" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Features</a>
-                    <a href="#pricing" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Pricing</a>
-                    <a href="#testimonials" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Testimonials</a>
                 </div>
 
                 <!-- CTA Button -->
                 <button class="btn-primary hidden sm:flex h-12" onclick="document.getElementById('cta-section').scrollIntoView({ behavior: 'smooth' })">
-                    Launch on Midnight
+                    Try the Concept
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                     </svg>
@@ -624,10 +622,8 @@
             <div id="mobile-menu" class="mobile-menu md:hidden mt-4 pb-4 border-t border-[var(--border)] pt-4">
                 <a href="#how-it-works" class="block py-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">How It Works</a>
                 <a href="#features" class="block py-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Features</a>
-                <a href="#pricing" class="block py-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Pricing</a>
-                <a href="#testimonials" class="block py-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Testimonials</a>
                 <button class="btn-primary w-full mt-4 h-12" onclick="document.getElementById('cta-section').scrollIntoView({ behavior: 'smooth' })">
-                    Launch on Midnight
+                    Try the Concept
                 </button>
             </div>
         </div>
@@ -647,18 +643,18 @@
                     </h1>
                     
                     <p class="text-lg lg:text-xl text-[var(--muted-foreground)] mb-8 lg:mb-10 max-w-lg leading-relaxed">
-                        Take back control with cryptographically-secured, zero-knowledge proof sharing. Your personal data lives where it should—with you. Built on Midnight blockchain.
+                        Take back control with cryptographically-secured, zero-knowledge proof sharing. Your personal data lives where it should—with you. A concept designed around the Midnight blockchain.
                     </p>
 
                     <div class="flex flex-col sm:flex-row gap-4">
                         <button class="btn-primary h-12 sm:h-14 px-6 sm:px-8 text-base sm:text-lg" onclick="document.getElementById('cta-section').scrollIntoView({ behavior: 'smooth' })">
-                            Get Started Free
+                            Get Started
                             <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                             </svg>
                         </button>
-                        <button class="btn-secondary h-12 sm:h-14 px-6 sm:px-8 text-base sm:text-lg">
-                            Watch Demo
+                        <button class="btn-secondary h-12 sm:h-14 px-6 sm:px-8 text-base sm:text-lg" onclick="document.getElementById('demo').scrollIntoView({ behavior: 'smooth' })">
+                            Try the Demo
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M8 5v14l11-7z" />
                             </svg>
@@ -667,13 +663,13 @@
 
                     <!-- Trust Badges -->
                     <div class="mt-12 lg:mt-16 pt-8 lg:pt-12 border-t border-[var(--border)] flex flex-col gap-6">
-                        <p class="text-sm font-mono-label text-[var(--muted-foreground)] uppercase tracking-[0.1em]">Trusted by Privacy-First Teams</p>
+                        <p class="text-sm font-mono-label text-[var(--muted-foreground)] uppercase tracking-[0.1em]">Concept prototype</p>
                         <div class="flex flex-wrap gap-4 items-center">
-                            <div class="text-sm font-semibold">Built on <span class="gradient-text">Midnight</span></div>
+                            <div class="text-sm font-semibold">Designed for <span class="gradient-text">Midnight</span></div>
                             <div class="h-6 w-px bg-[var(--border)]"></div>
                             <div class="text-sm font-semibold">Zero-Knowledge Proofs</div>
                             <div class="h-6 w-px bg-[var(--border)]"></div>
-                            <div class="text-sm font-semibold">Cryptographically Secure</div>
+                            <div class="text-sm font-semibold">Runs in your browser</div>
                         </div>
                     </div>
                 </div>
@@ -747,12 +743,12 @@
             <!-- Timeline -->
             <div class="max-w-3xl mx-auto relative">
                 <!-- Desktop Timeline Line -->
-                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-[var(--accent)] to-[var(--accent-secondary)]"></div>
+                <div class="hidden bg-gradient-to-b from-[var(--accent)] to-[var(--accent-secondary)]"></div>
 
                 <!-- Step 1 -->
                 <div class="timeline-item mb-12 lg:mb-20 animate-fade-in-up stagger-1">
                     <div class="timeline-number">1</div>
-                    <div class="md:max-w-xs">
+                    <div class="md:max-w-xl">
                         <h3 class="text-xl lg:text-2xl font-semibold mb-3">Connect Your Data</h3>
                         <p class="text-[var(--muted-foreground)] leading-relaxed">
                             Link your documents, files, and personal information. Everything is encrypted end-to-end immediately upon upload to your vault.
@@ -763,7 +759,7 @@
                 <!-- Step 2 -->
                 <div class="timeline-item mb-12 lg:mb-20 animate-fade-in-up stagger-2">
                     <div class="timeline-number">2</div>
-                    <div class="md:max-w-xs md:ml-auto">
+                    <div class="md:max-w-xl">
                         <h3 class="text-xl lg:text-2xl font-semibold mb-3">Create Proof</h3>
                         <p class="text-[var(--muted-foreground)] leading-relaxed">
                             Generate zero-knowledge proofs to share specific attributes without revealing sensitive information. Prove you meet requirements without exposure.
@@ -774,7 +770,7 @@
                 <!-- Step 3 -->
                 <div class="timeline-item animate-fade-in-up stagger-3">
                     <div class="timeline-number">3</div>
-                    <div class="md:max-w-xs">
+                    <div class="md:max-w-xl">
                         <h3 class="text-xl lg:text-2xl font-semibold mb-3">Share Selectively</h3>
                         <p class="text-[var(--muted-foreground)] leading-relaxed">
                             Share proofs with services or organizations. They verify, you stay private. Complete transparency in what you're sharing.
@@ -816,7 +812,7 @@
                     </div>
                     <h3 class="text-lg font-semibold mb-2">End-to-End Encryption</h3>
                     <p class="text-[var(--muted-foreground)] text-sm leading-relaxed">
-                        Military-grade encryption ensures only you can decrypt your data. Even EchoVault can't access your vault.
+                        The design encrypts data on your device, so the service itself could never read your vault.
                     </p>
                 </div>
 
@@ -855,7 +851,7 @@
                     </div>
                     <h3 class="text-lg font-semibold mb-2">Decentralized</h3>
                     <p class="text-[var(--muted-foreground)] text-sm leading-relaxed">
-                        Built on Midnight blockchain. No central authority. Your data belongs to you, permanently.
+                        A concept designed around the Midnight blockchain. No central authority. Your data belongs to you, permanently.
                     </p>
                 </div>
 
@@ -940,49 +936,7 @@
         </div>
     </section>
 
-    <!-- Live Stats Section -->
-    <section class="py-24 sm:py-32 lg:py-44 section-dark dot-pattern relative overflow-hidden">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <!-- Decorative Glow -->
-            <div class="absolute -bottom-40 -right-40 w-96 h-96 rounded-full blur-3xl bg-[var(--accent)] opacity-10"></div>
-
-            <div class="text-center mb-16 lg:mb-24">
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-                    <span class="gradient-text">Growing Privacy</span> Movement
-                </h2>
-                <p class="text-lg text-white/70 max-w-2xl mx-auto">
-                    Join thousands of users who have taken back control of their personal data.
-                </p>
-            </div>
-
-            <!-- Stats Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Stat 1 -->
-                <div class="text-center animate-fade-in-up stagger-1" style="animation-delay: 0.1s;">
-                    <div class="stat-counter" data-target="12500">0</div>
-                    <p class="text-white/70 mt-2">Active Users</p>
-                </div>
-
-                <!-- Stat 2 -->
-                <div class="text-center animate-fade-in-up stagger-2" style="animation-delay: 0.2s;">
-                    <div class="stat-counter" data-target="847">0</div>
-                    <p class="text-white/70 mt-2">Proofs Generated</p>
-                </div>
-
-                <!-- Stat 3 -->
-                <div class="text-center animate-fade-in-up stagger-3" style="animation-delay: 0.3s;">
-                    <div class="stat-counter" data-target="2.5">0</div>
-                    <p class="text-white/70 mt-2">TB Data Secured</p>
-                </div>
-
-                <!-- Stat 4 -->
-                <div class="text-center animate-fade-in-up stagger-4" style="animation-delay: 0.4s;">
-                    <div class="stat-counter" data-target="99.99">0</div>
-                    <p class="text-white/70 mt-2">Uptime %</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    
 
     <!-- Use Cases Section -->
     <section class="py-24 sm:py-32 lg:py-44">
@@ -1070,74 +1024,10 @@
     </section>
 
     <!-- Testimonials Section -->
-    <section id="testimonials" class="py-24 sm:py-32 lg:py-44">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Label -->
-            <div class="flex justify-center mb-12 lg:mb-16">
-                <div class="section-label">
-                    <span class="section-label-dot animate-pulse-dot"></span>
-                    <span class="section-label-text">Testimonials</span>
-                </div>
-            </div>
-
-            <div class="text-center mb-16 lg:mb-24">
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-                    Users Love <span class="gradient-text">Privacy</span>
-                </h2>
-                <p class="text-lg text-[var(--muted-foreground)] max-w-2xl mx-auto">
-                    See what privacy-conscious professionals are saying about taking back control.
-                </p>
-            </div>
-
-            <!-- Testimonials Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-center">
-                <!-- Testimonial 1 -->
-                <div class="testimonial-card animate-fade-in-up stagger-1" style="animation-delay: 0.1s;">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-[#FF6B6B] to-[#FF8E53]"></div>
-                        <div>
-                            <p class="font-semibold text-sm">Sarah Chen</p>
-                            <p class="text-xs text-[var(--muted-foreground)]">Financial Analyst</p>
-                        </div>
-                    </div>
-                    <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
-                        "EchoVault completely changed how I think about data sharing. I can finally work with financial institutions without giving them my entire history."
-                    </p>
-                </div>
-
-                <!-- Testimonial 2 (Center - Featured) -->
-                <div class="testimonial-card md:translate-y-8 animate-fade-in-up stagger-2" style="animation-delay: 0.2s;">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-[#4F46E5] to-[#7C3AED]"></div>
-                        <div>
-                            <p class="font-semibold text-sm">Marcus Williams</p>
-                            <p class="text-xs text-[var(--muted-foreground)]">Tech Entrepreneur</p>
-                        </div>
-                    </div>
-                    <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
-                        "This is what we've been waiting for. True zero-knowledge proof infrastructure that actually works. The privacy revolution starts here."
-                    </p>
-                </div>
-
-                <!-- Testimonial 3 -->
-                <div class="testimonial-card animate-fade-in-up stagger-3" style="animation-delay: 0.3s;">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-[#10B981] to-[#059669]"></div>
-                        <div>
-                            <p class="font-semibold text-sm">Emma Rodriguez</p>
-                            <p class="text-xs text-[var(--muted-foreground)]">Privacy Lawyer</p>
-                        </div>
-                    </div>
-                    <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
-                        "Finally, a tool that respects both technology and legal requirements. My clients can meet compliance without losing privacy rights."
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
+    
 
     <!-- Interactive Demo Section -->
-    <section class="py-24 sm:py-32 lg:py-44">
+    <section id="demo" class="py-24 sm:py-32 lg:py-44">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <!-- Section Label -->
             <div class="flex justify-center mb-12 lg:mb-16">
@@ -1226,7 +1116,7 @@
                                     0x3f8c2a94b1e7d5f...
                                 </p>
                                 <p class="text-xs text-[var(--muted-foreground)] mb-6">
-                                    Zero-knowledge proof generated
+                                    SHA-256 commitment generated (demo)
                                 </p>
                                 <button class="btn-primary w-full" onclick="shareProof()">
                                     Share Proof
@@ -1239,7 +1129,7 @@
 
                         <!-- Instructions -->
                         <p class="text-xs text-[var(--muted-foreground)] mt-6 text-center">
-                            Select which fields to include in your proof. The system generates a cryptographic proof without exposing your private data.
+                            Select which fields to include in your proof. This demo hashes the selected fields with a random salt. A production version would use a real zero-knowledge circuit.
                         </p>
                     </div>
                 </div>
@@ -1248,139 +1138,7 @@
     </section>
 
     <!-- Pricing Section -->
-    <section id="pricing" class="py-24 sm:py-32 lg:py-44">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Label -->
-            <div class="flex justify-center mb-12 lg:mb-16">
-                <div class="section-label">
-                    <span class="section-label-dot animate-pulse-dot"></span>
-                    <span class="section-label-text">Pricing</span>
-                </div>
-            </div>
-
-            <div class="text-center mb-16 lg:mb-24">
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-                    Simple, Transparent <span class="gradient-text">Pricing</span>
-                </h2>
-                <p class="text-lg text-[var(--muted-foreground)] max-w-2xl mx-auto">
-                    Privacy should be affordable. Choose the plan that fits your needs.
-                </p>
-            </div>
-
-            <!-- Pricing Cards -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-5xl mx-auto">
-                <!-- Basic Plan -->
-                <div class="pricing-card animate-fade-in-up stagger-1" style="animation-delay: 0.1s;">
-                    <h3 class="text-xl font-semibold mb-2">Starter</h3>
-                    <p class="text-[var(--muted-foreground)] text-sm mb-6">For individuals</p>
-                    <div class="mb-6">
-                        <span class="text-4xl font-bold">Free</span>
-                        <span class="text-[var(--muted-foreground)] text-sm ml-2">forever</span>
-                    </div>
-                    <button class="btn-secondary w-full mb-8">Get Started</button>
-                    <div class="space-y-3 text-sm">
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>1 GB Storage</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>Basic ZK Proofs</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>2 Recipients</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pro Plan (Featured) -->
-                <div class="pricing-card featured animate-fade-in-up stagger-2" style="animation-delay: 0.2s;">
-                    <div class="absolute top-4 right-4">
-                        <span class="section-label" style="font-size: 11px; padding: 0.25rem 0.75rem;">
-                            <span class="section-label-dot" style="animation: pulse-dot 2s infinite;"></span>
-                            <span class="section-label-text" style="font-size: 10px;">Most Popular</span>
-                        </span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2">Professional</h3>
-                    <p class="text-[var(--muted-foreground)] text-sm mb-6">For teams</p>
-                    <div class="mb-6">
-                        <span class="text-4xl font-bold">$9</span>
-                        <span class="text-[var(--muted-foreground)] text-sm ml-2">/month</span>
-                    </div>
-                    <button class="btn-primary w-full mb-8">Start Free Trial</button>
-                    <div class="space-y-3 text-sm">
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>50 GB Storage</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>Advanced ZK Proofs</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>Unlimited Recipients</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>API Access</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Enterprise Plan -->
-                <div class="pricing-card animate-fade-in-up stagger-3" style="animation-delay: 0.3s;">
-                    <h3 class="text-xl font-semibold mb-2">Enterprise</h3>
-                    <p class="text-[var(--muted-foreground)] text-sm mb-6">For organizations</p>
-                    <div class="mb-6">
-                        <span class="text-4xl font-bold">Custom</span>
-                    </div>
-                    <button class="btn-secondary w-full mb-8">Contact Sales</button>
-                    <div class="space-y-3 text-sm">
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>Unlimited Storage</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>Dedicated Support</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>Custom Compliance</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <svg class="w-5 h-5 text-[var(--accent)]" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
-                            </svg>
-                            <span>SLA & Security Audit</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    
 
     <!-- Final CTA Section -->
     <section id="cta-section" class="py-24 sm:py-32 lg:py-44 section-dark dot-pattern relative overflow-hidden">
@@ -1393,7 +1151,7 @@
                     Ready to Reclaim <span style="background: linear-gradient(to right, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.5)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Your Privacy</span>
                 </h2>
                 <p class="text-lg text-white/70 max-w-2xl mx-auto">
-                    Join the privacy revolution. Start free today. No credit card required.
+                    Try the form below. It is part of the prototype, so nothing is sent or stored.
                 </p>
             </div>
 
@@ -1407,14 +1165,14 @@
                         required
                     >
                     <button type="submit" class="btn-primary h-14 text-base w-full">
-                        Launch on Midnight
+                        Try the Concept
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                         </svg>
                     </button>
                 </form>
                 <p class="text-xs text-white/50 text-center mt-4">
-                    We respect your privacy. Your data is never sold or shared.
+                    Demo form: your email never leaves this page.
                 </p>
             </div>
         </div>
@@ -1423,7 +1181,7 @@
     <!-- Footer -->
     <footer class="py-12 lg:py-16 border-t border-[var(--border)]">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+            <div class="grid grid-cols-1 gap-8 mb-6">
                 <!-- Brand -->
                 <div>
                     <div class="flex items-center gap-3 mb-4">
@@ -1436,64 +1194,8 @@
                         Privacy-first personal data vault built on Midnight. Your data. Your rules. Finally private.
                     </p>
                 </div>
-
-                <!-- Product Links -->
-                <div>
-                    <h4 class="font-semibold mb-4">Product</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Features</a></li>
-                        <li><a href="#pricing" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Pricing</a></li>
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Security</a></li>
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Roadmap</a></li>
-                    </ul>
-                </div>
-
-                <!-- Company Links -->
-                <div>
-                    <h4 class="font-semibold mb-4">Company</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">About</a></li>
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Blog</a></li>
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Careers</a></li>
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Contact</a></li>
-                    </ul>
-                </div>
-
-                <!-- Legal Links -->
-                <div>
-                    <h4 class="font-semibold mb-4">Legal</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Privacy</a></li>
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Terms</a></li>
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Cookies</a></li>
-                        <li><a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Status</a></li>
-                    </ul>
-                </div>
             </div>
-
-            <!-- Bottom Footer -->
-            <div class="border-t border-[var(--border)] pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <p class="text-sm text-[var(--muted-foreground)]">
-                    © 2026 EchoVault. Built with privacy.
-                </p>
-                <div class="flex items-center gap-4">
-                    <a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-                        </svg>
-                    </a>
-                    <a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M23.953 4.57a10 10 0 002.856-3.51 10.02 10.02 0 01-2.856 1.1 5.01 5.01 0 002.19-2.76 10.05 10.05 0 01-3.169 1.21 5.007 5.007 0 00-8.544 4.56 14.232 14.232 0 01-10.33-5.23 5.01 5.01 0 001.551 6.68 4.98 4.98 0 01-2.27-.616v.061a5.007 5.007 0 004.018 4.908 4.985 4.985 0 01-2.26.086 5.009 5.009 0 004.68 3.476 10.04 10.04 0 01-6.177 2.135c-.402 0-.8-.024-1.19-.074a14.201 14.201 0 007.713 2.261c9.264 0 14.33-7.666 14.33-14.33 0-.218-.005-.435-.014-.653a10.23 10.23 0 002.516-2.625z"/>
-                        </svg>
-                    </a>
-                    <a href="#" class="text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
+            <p class="text-sm text-[var(--muted-foreground)]">Student concept prototype. No real accounts, blockchain transactions or stored data. Not affiliated with Midnight.</p>
         </div>
     </footer>
 
@@ -1532,40 +1234,6 @@
             elements.forEach(el => observer.observe(el));
         };
 
-        // Counter animation
-        const animateCounters = () => {
-            const counters = document.querySelectorAll('.stat-counter');
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const counter = entry.target;
-                        const target = parseFloat(counter.getAttribute('data-target'));
-                        let current = 0;
-                        const increment = target / 50;
-                        
-                        const updateCounter = () => {
-                            if (current < target) {
-                                current += increment;
-                                if (current > target) current = target;
-                                
-                                if (counter.getAttribute('data-target').includes('.')) {
-                                    counter.textContent = current.toFixed(2);
-                                } else {
-                                    counter.textContent = Math.floor(current).toLocaleString();
-                                }
-                                requestAnimationFrame(updateCounter);
-                            }
-                        };
-                        
-                        updateCounter();
-                        observer.unobserve(counter);
-                    }
-                });
-            }, { threshold: 0.15 });
-
-            counters.forEach(counter => observer.observe(counter));
-        };
-
         // Demo: Toggle field functionality
         function toggleField(btn, fieldId) {
             btn.classList.toggle('active');
@@ -1575,7 +1243,8 @@
         }
 
         // Demo: Update proof display
-        function updateProof() {
+        let proofRun = 0;
+        async function updateProof() {
             const activeFields = document.querySelectorAll('.data-field:not(.blurred)');
             const proofStatus = document.getElementById('proof-status');
             const proofContent = document.getElementById('proof-content');
@@ -1584,14 +1253,14 @@
                 proofStatus.style.display = 'none';
                 proofContent.style.display = 'block';
 
-                // Generate a pseudo-random hash
-                const hashInput = Array.from(activeFields).map(f => f.textContent).join('');
-                let hash = '0x';
-                for (let i = 0; i < 16; i++) {
-                    hash += Math.floor(Math.random() * 16).toString(16);
-                }
-                hash += '...';
-                document.getElementById('proof-hash').textContent = hash;
+                // Salted SHA-256 commitment over the selected fields
+                const run = ++proofRun;
+                const text = Array.from(activeFields).map(f => f.textContent.trim().replace(/\s+/g, ' ')).join('|');
+                const salt = Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0')).join('');
+                const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(salt + text));
+                if (run !== proofRun) return;
+                const hex = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, '0')).join('');
+                document.getElementById('proof-hash').textContent = `0x${hex.slice(0, 24)}...`;
             } else {
                 proofStatus.style.display = 'block';
                 proofContent.style.display = 'none';
@@ -1600,21 +1269,20 @@
 
         // Demo: Share proof
         function shareProof() {
-            alert('Proof shared successfully! Recipients can verify without seeing your data.');
+            alert('Demo only: a full version would send this proof to the recipient.');
         }
 
         // Handle CTA form submission
         function handleSignup(event) {
             event.preventDefault();
             const email = event.target.querySelector('input[type="email"]').value;
-            alert(`Welcome to EchoVault! We've sent a confirmation email to ${email}`);
+            alert(`Thanks! This is a demo, so nothing was sent to ${email}.`);
             event.target.reset();
         }
 
         // Initialize animations on page load
         window.addEventListener('load', () => {
             animateOnScroll();
-            animateCounters();
         });
 
         // Reinitialize scroll animations on resize

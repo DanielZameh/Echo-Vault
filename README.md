@@ -1,22 +1,21 @@
-# Echo Vault 🔐
+# EchoVault
 
-**Privacy-first identity and data sharing powered by zero-knowledge proofs**
+A design prototype for sharing proof about personal data without handing over the data itself.
 
-Echo Vault explores how people can share and verify information without revealing unnecessary personal data, using zero-knowledge proof concepts (built on the Midnight ecosystem ideas).
+![EchoVault home page](docs/home.png)
 
-### What it does
-- Focuses on privacy-preserving identity and data sharing
-- Demonstrates the idea of proving something is true without revealing the underlying data
-- Built as a conceptual / prototype project around modern privacy technology
+![Choosing which fields go into a proof](docs/demo.png)
 
-### Why it matters
-Most systems today force users to over-share personal data. Echo Vault experiments with a better approach: share only what’s needed, prove the rest.
+## What works
 
-### Tech Stack
-- HTML / CSS / JavaScript
+- A landing page that explains the idea
+- A demo where you choose which fields to include
+- A salted SHA-256 commitment made in the browser from those fields
 
-### Status
-Prototype / Exploratory project
+## What is not built
 
----
-Privacy should be the default, not an extra feature.
+There is no account system, storage, blockchain connection or real zero-knowledge circuit. The concept is designed around [Midnight](https://midnight.network) but is not affiliated with it.
+
+## Run it
+
+Open `index.html` in a browser. There is nothing to install or build.
